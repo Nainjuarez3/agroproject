@@ -1,0 +1,40 @@
+> Task :android-sdk-v5-uxsdk:preBuild UP-TO-DATE
+> Task :android-sdk-v5-uxsdk:preDebugBuild UP-TO-DATE
+> Task :android-sdk-v5-uxsdk:checkDebugAarMetadata FAILED
+
+[Incubating] Problems report is available at: file:///C:/Users/nainj/AndroidStudioProjects/AgroDronePlanner/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':android-sdk-v5-uxsdk:checkDebugAarMetadata'.
+> Could not resolve all files for configuration ':android-sdk-v5-uxsdk:debugRuntimeClasspath'.
+   > Could not find org.maplibre.gl:android-plugin-turf:5.9.0.
+     Searched in the following locations:
+       - https://dl.google.com/dl/android/maven2/org/maplibre/gl/android-plugin-turf/5.9.0/android-plugin-turf-5.9.0.pom
+       - https://repo.maven.apache.org/maven2/org/maplibre/gl/android-plugin-turf/5.9.0/android-plugin-turf-5.9.0.pom
+       - https://jitpack.io/org/maplibre/gl/android-plugin-turf/5.9.0/android-plugin-turf-5.9.0.pom
+     Required by:
+         project ':android-sdk-v5-uxsdk'
+   > Could not find com.mikepenz:google-material-typeface:3.0.1.4.original.
+     Searched in the following locations:
+       - https://dl.google.com/dl/android/maven2/com/mikepenz/google-material-typeface/3.0.1.4.original/google-material-typeface-3.0.1.4.original.pom
+       - https://repo.maven.apache.org/maven2/com/mikepenz/google-material-typeface/3.0.1.4.original/google-material-typeface-3.0.1.4.original.pom
+       - https://jitpack.io/com/mikepenz/google-material-typeface/3.0.1.4.original/google-material-typeface-3.0.1.4.original.pom
+     Required by:
+         project ':android-sdk-v5-uxsdk'
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to generate a Build Scan (Powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.1.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 7s
+1 actionable task: 1 executed

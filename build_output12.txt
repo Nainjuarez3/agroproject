@@ -1,0 +1,22 @@
+e: file:///C:/Users/nainj/AndroidStudioProjects/AgroDronePlanner/settings.gradle.kts:19:9: Unresolved reference 'jcenter'.
+
+FAILURE: Build failed with an exception.
+
+* Where:
+Settings file 'C:\Users\nainj\AndroidStudioProjects\AgroDronePlanner\settings.gradle.kts' line: 19
+
+* What went wrong:
+Script compilation error:
+
+  Line 19:         jcenter()
+                   ^ Unresolved reference 'jcenter'.
+
+1 error
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to generate a Build Scan (Powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 4s

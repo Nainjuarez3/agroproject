@@ -1,0 +1,37 @@
+
+FAILURE: Build completed with 2 failures.
+
+1: Task failed with an exception.
+-----------
+* Where:
+Build file 'C:\Users\nainj\AndroidStudioProjects\AgroDronePlanner\android-sdk-v5-uxsdk\build.gradle' line: 3
+
+* What went wrong:
+A problem occurred evaluating project ':android-sdk-v5-uxsdk'.
+> Failed to apply plugin 'kotlin-kapt'.
+   > The 'org.jetbrains.kotlin.kapt' plugin is not compatible with built-in Kotlin support.
+     Solution:
+       - [Recommended] Migrate this project to built-in Kotlin (https://developer.android.com/r/tools/built-in-kotlin).
+       - Or set the Gradle property 'android.builtInKotlin=false' and 'android.newDsl=false' to temporarily bypass this issue.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to generate a Build Scan (Powered by Develocity).
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+2: Task failed with an exception.
+-----------
+* What went wrong:
+A problem occurred configuring project ':android-sdk-v5-uxsdk'.
+> Android Gradle Plugin: project ':android-sdk-v5-uxsdk' does not specify `compileSdk` in build.gradle (C:\Users\nainj\AndroidStudioProjects\AgroDronePlanner\android-sdk-v5-uxsdk\build.gradle).
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to generate a Build Scan (Powered by Develocity).
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+BUILD FAILED in 4s

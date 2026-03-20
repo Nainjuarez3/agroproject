@@ -1,0 +1,27 @@
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:processDebugNavigationResources FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:processDebugNavigationResources'.
+> Could not resolve all files for configuration ':app:debugRuntimeClasspath'.
+   > Could not find com.dji:dji-sdk-v5-uxsdk:5.10.0.
+     Searched in the following locations:
+       - https://dl.google.com/dl/android/maven2/com/dji/dji-sdk-v5-uxsdk/5.10.0/dji-sdk-v5-uxsdk-5.10.0.pom
+       - https://repo.maven.apache.org/maven2/com/dji/dji-sdk-v5-uxsdk/5.10.0/dji-sdk-v5-uxsdk-5.10.0.pom
+     Required by:
+         project ':app'
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to generate a Build Scan (Powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 4s
+3 actionable tasks: 1 executed, 2 up-to-date

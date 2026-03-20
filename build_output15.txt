@@ -1,0 +1,233 @@
+> Task :android-sdk-v5-uxsdk:preBuild UP-TO-DATE
+> Task :android-sdk-v5-uxsdk:preDebugBuild UP-TO-DATE
+> Task :android-sdk-v5-uxsdk:mergeDebugJniLibFolders UP-TO-DATE
+> Task :android-sdk-v5-uxsdk:mergeDebugNativeLibs NO-SOURCE
+> Task :android-sdk-v5-uxsdk:stripDebugDebugSymbols NO-SOURCE
+> Task :android-sdk-v5-uxsdk:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :android-sdk-v5-uxsdk:checkDebugAarMetadata
+> Task :android-sdk-v5-uxsdk:dataBindingMergeDependencyArtifactsDebug UP-TO-DATE
+> Task :android-sdk-v5-uxsdk:generateDebugResources UP-TO-DATE
+> Task :android-sdk-v5-uxsdk:packageDebugResources UP-TO-DATE
+> Task :android-sdk-v5-uxsdk:processDebugNavigationResources UP-TO-DATE
+> Task :android-sdk-v5-uxsdk:parseDebugLocalResources UP-TO-DATE
+> Task :android-sdk-v5-uxsdk:dataBindingGenBaseClassesDebug
+> Task :android-sdk-v5-uxsdk:generateDebugRFile UP-TO-DATE
+> Task :android-sdk-v5-uxsdk:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :android-sdk-v5-uxsdk:generateDebugAssets UP-TO-DATE
+> Task :android-sdk-v5-uxsdk:mergeDebugAssets UP-TO-DATE
+> Task :android-sdk-v5-uxsdk:javaPreCompileDebug UP-TO-DATE
+> Task :android-sdk-v5-uxsdk:prepareDebugArtProfile UP-TO-DATE
+> Task :android-sdk-v5-uxsdk:prepareLintJarForPublish UP-TO-DATE
+> Task :android-sdk-v5-uxsdk:processDebugManifest UP-TO-DATE
+> Task :android-sdk-v5-uxsdk:writeDebugAarMetadata UP-TO-DATE
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:generateDebugRFile UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:compressDebugAssets UP-TO-DATE
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+> Task :android-sdk-v5-uxsdk:compileDebugLibraryResources UP-TO-DATE
+> Task :app:checkDebugAarMetadata
+> Task :app:checkDebugDuplicateClasses
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+> Task :android-sdk-v5-uxsdk:extractDebugAnnotations
+> Task :android-sdk-v5-uxsdk:compileDebugKotlin
+> Task :app:mergeExtDexDebug
+
+> Task :android-sdk-v5-uxsdk:extractDebugAnnotations
+Warning: dji.v5.ux.core.ui.hsi.HSIMarkerLayer.IndicatorAlign: The typedef annotation should have @Retention(RetentionPolicy.SOURCE)
+Warning: dji.v5.ux.core.widget.battery.BatteryInfoWidget.Temperature: The typedef annotation should have @Retention(RetentionPolicy.SOURCE)
+Warning: dji.v5.ux.mapkit.core.Mapkit.MapProviderConstant: The typedef annotation should have @Retention(RetentionPolicy.SOURCE)
+Warning: dji.v5.ux.remotecontroller.calibration.OnCalibrationListener.RcPartType: The typedef annotation should have @Retention(RetentionPolicy.SOURCE)
+
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :android-sdk-v5-uxsdk:extractDeepLinksDebug
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+
+> Task :app:processDebugMainManifest
+[com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\nainj\.gradle\caches\9.1.0\transforms\62fc5d831062baac70487008860f5a68\workspace\transformed\dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:33:9-41 Warning:
+	android:extractNativeLibs is set to true in a dependency's AndroidManifest.xml, but not in the app's merged manifest. If the dependency truly requires its native libraries to be extracted, the app can be configured to do so by setting the jniLibs.useLegacyPackaging DSL to true.
+Otherwise, you can silence this type of warning by adding android.experimental.suppressExtractNativeLibsWarnings=true to your gradle.properties file.
+
+> Task :app:processDebugManifest
+> Task :android-sdk-v5-uxsdk:copyDebugJniLibsProjectOnly
+> Task :app:mergeDebugJniLibFolders UP-TO-DATE
+> Task :app:validateSigningDebug UP-TO-DATE
+> Task :app:writeDebugAppMetadata UP-TO-DATE
+> Task :app:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :app:processDebugManifestForPackage
+> Task :app:mergeDebugNativeLibs
+
+> Task :app:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libmapbox-gl.so. Run with --info option to learn more.
+
+> Task :android-sdk-v5-uxsdk:compileDebugKotlin FAILED
+e: file:///C:/Users/nainj/AndroidStudioProjects/AgroDronePlanner/android-sdk-v5-uxsdk/src/main/java/dji/v5/ux/accessory/RTKSatelliteStatusWidget.kt:500:55 Unresolved reference 'isM4EProduct'.
+e: file:///C:/Users/nainj/AndroidStudioProjects/AgroDronePlanner/android-sdk-v5-uxsdk/src/main/java/dji/v5/ux/accessory/RTKSatelliteStatusWidget.kt:500:85 Unresolved reference 'isM4DProduct'.
+e: file:///C:/Users/nainj/AndroidStudioProjects/AgroDronePlanner/android-sdk-v5-uxsdk/src/main/java/dji/v5/ux/accessory/RTKTypeSwitchWidgetModel.kt:148:62 Unresolved reference 'isM4EProduct'.
+e: file:///C:/Users/nainj/AndroidStudioProjects/AgroDronePlanner/android-sdk-v5-uxsdk/src/main/java/dji/v5/ux/accessory/RTKTypeSwitchWidgetModel.kt:148:92 Unresolved reference 'isM4DProduct'.
+e: file:///C:/Users/nainj/AndroidStudioProjects/AgroDronePlanner/android-sdk-v5-uxsdk/src/main/java/dji/v5/ux/accessory/data/DJIRTKBaseStationConnectInfo.kt:3:46 Unresolved reference 'BaseStationDeviceType'.
+e: file:///C:/Users/nainj/AndroidStudioProjects/AgroDronePlanner/android-sdk-v5-uxsdk/src/main/java/dji/v5/ux/accessory/data/DJIRTKBaseStationConnectInfo.kt:20:5 None of the following candidates is applicable:
+constructor(): RTKStationInfo
+constructor(p0: Int!, p1: Int!, p2: String!): RTKStationInfo
+e: file:///C:/Users/nainj/AndroidStudioProjects/AgroDronePlanner/android-sdk-v5-uxsdk/src/main/java/dji/v5/ux/accessory/data/DJIRTKBaseStationConnectInfo.kt:20:64 Unresolved reference 'BaseStationDeviceType'.
+e: file:///C:/Users/nainj/AndroidStudioProjects/AgroDronePlanner/android-sdk-v5-uxsdk/src/main/java/dji/v5/ux/core/ui/hsi/config/IOmniAbility.kt:55:154 Unresolved reference 'DJI_MATRICE_400'.
+e: file:///C:/Users/nainj/AndroidStudioProjects/AgroDronePlanner/android-sdk-v5-uxsdk/src/main/java/dji/v5/ux/core/ui/hsi/fpv/IFPVParams.kt:44:101 Unresolved reference 'DJI_MATRICE_400'.
+e: file:///C:/Users/nainj/AndroidStudioProjects/AgroDronePlanner/android-sdk-v5-uxsdk/src/main/java/dji/v5/ux/core/widget/fpv/FPVWidget.kt:333:42 Unresolved reference 'VISION_ASSIST'.
+e: file:///C:/Users/nainj/AndroidStudioProjects/AgroDronePlanner/android-sdk-v5-uxsdk/src/main/java/dji/v5/ux/core/widget/fpv/FPVWidgetModel.kt:155:54 Unresolved reference 'VISION_ASSIST'.
+e: file:///C:/Users/nainj/AndroidStudioProjects/AgroDronePlanner/android-sdk-v5-uxsdk/src/main/java/dji/v5/ux/core/widget/fpv/FPVWidgetModel.kt:185:59 Unresolved reference 'enableVisionAssist'.
+e: file:///C:/Users/nainj/AndroidStudioProjects/AgroDronePlanner/android-sdk-v5-uxsdk/src/main/java/dji/v5/ux/core/widget/videosignal/VideoSignalWidget.kt:244:31 Unresolved reference 'BAND_MULTI'.
+e: file:///C:/Users/nainj/AndroidStudioProjects/AgroDronePlanner/android-sdk-v5-uxsdk/src/main/java/dji/v5/ux/core/widget/videosignal/VideoSignalWidget.kt:262:39 Unresolved reference 'BAND_MULTI'.
+e: file:///C:/Users/nainj/AndroidStudioProjects/AgroDronePlanner/android-sdk-v5-uxsdk/src/main/java/dji/v5/ux/obstacle/AvoidanceShortcutWidget.kt:223:62 Unresolved reference 'isM4EProduct'.
+e: file:///C:/Users/nainj/AndroidStudioProjects/AgroDronePlanner/android-sdk-v5-uxsdk/src/main/java/dji/v5/ux/obstacle/AvoidanceShortcutWidget.kt:223:92 Unresolved reference 'isM4DProduct'.
+e: file:///C:/Users/nainj/AndroidStudioProjects/AgroDronePlanner/android-sdk-v5-uxsdk/src/main/java/dji/v5/ux/obstacle/AvoidanceShortcutWidget.kt:249:189 Unresolved reference 'isM400Product'.
+
+> Task :app:processDebugResources
+
+warn: removing resource com.example.agrodroneplanner:dimen/dialog_multi_rc_gimbal_source_change_width without required default value.
+warn: removing resource com.example.agrodroneplanner:string/flight_forbid_warn_alert_txt without required default value.
+warn: removing resource com.example.agrodroneplanner:string/flight_forbid_warn_edge_alert_txt without required default value.
+warn: removing resource com.example.agrodroneplanner:string/flight_frb_new_around_frb without required default value.
+warn: removing resource com.example.agrodroneplanner:string/flight_frb_new_around_limit without required default value.
+warn: removing resource com.example.agrodroneplanner:string/flight_frb_new_around_limit_height without required default value.
+warn: removing resource com.example.agrodroneplanner:string/flight_frb_new_around_to_open_license without required default value.
+warn: removing resource com.example.agrodroneplanner:string/flight_frb_new_around_to_unlock without required default value.
+warn: removing resource com.example.agrodroneplanner:string/flight_frb_new_below_limit_height without required default value.
+warn: removing resource com.example.agrodroneplanner:string/flight_frb_new_enhance_warning without required default value.
+warn: removing resource com.example.agrodroneplanner:string/flight_frb_new_in_auth_no_license without required default value.
+warn: removing resource com.example.agrodroneplanner:string/flight_frb_new_in_auth_with_license without required default value.
+warn: removing resource com.example.agrodroneplanner:string/flight_frb_new_limit_height_lose_gps without required default value.
+warn: removing resource com.example.agrodroneplanner:string/flight_frb_new_seem_in_auth_no_license without required default value.
+warn: removing resource com.example.agrodroneplanner:string/flight_frb_new_touch_to_open_license without required default value.
+warn: removing resource com.example.agrodroneplanner:string/flyfrb_map_click_pop_end_at without required default value.
+warn: removing resource com.example.agrodroneplanner:string/flyfrb_map_click_pop_in_auth_zone without required default value.
+warn: removing resource com.example.agrodroneplanner:string/flyfrb_map_click_pop_in_enhance_warning_zone without required default value.
+warn: removing resource com.example.agrodroneplanner:string/flyfrb_map_click_pop_in_height_zone without required default value.
+warn: removing resource com.example.agrodroneplanner:string/flyfrb_map_click_pop_in_limit_zone without required default value.
+warn: removing resource com.example.agrodroneplanner:string/flyfrb_map_click_pop_in_warning_zone without required default value.
+warn: removing resource com.example.agrodroneplanner:string/flyfrb_map_click_pop_start_at without required default value.
+warn: removing resource com.example.agrodroneplanner:string/flyfrb_map_click_pop_title without required default value.
+warn: removing resource com.example.agrodroneplanner:string/geo_zones without required default value.
+warn: removing resource com.example.agrodroneplanner:string/limit_tips_touch without required default value.
+warn: removing resource com.example.agrodroneplanner:string/limit_tips_touch_auth without required default value.
+warn: removing resource com.example.agrodroneplanner:string/limit_tips_touch_limit_height without required default value.
+warn: removing resource com.example.agrodroneplanner:string/limit_tips_touch_special_unlock without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_apply_description without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_fly_zone_class_e0 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_fly_zone_parcels without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_fly_zone_power_plants without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_fly_zone_prisons without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_fly_zone_schools without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_fly_zone_stadiums without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_fly_zone_sua_prhobited without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_fly_zone_warning without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_http_request_area_cannot_unlock_error_prompt without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_http_request_error_common_prompt without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_http_request_token_error_prompt without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_http_request_too_more_license_error_prompt without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_http_request_too_more_unlock_error_prompt without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_http_request_verify_error_prompt without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_license_apply_qr_description without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_license_apply_title without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_map_title without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_server_error_account_format without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_server_error_format without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_server_error_not_allow_unlimit without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_server_error_not_login without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_server_error_parameter without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_server_error_signature without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_server_error_sn_empty without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_server_error_system_busy without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_server_error_too_frequent without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_server_error_too_more_unlimit without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_server_error_user_not_verify without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_unlimit_fail_toast_txt without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_unlock_desc_radius without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_unlock_new_unlock_type_country without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_unlock_new_unlock_type_geo without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_unlock_new_unlock_type_height without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_unlock_new_unlock_type_polygon without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_unlock_new_unlock_type_whitelist without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_unlock_special_polygon_desc without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_unlock_v3_app_license_too_old without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_unlock_v3_app_license_too_old_dynamic without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_unlock_v3_error_code without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_unlock_v3_error_keyversion_not_got without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_unlock_v3_error_keyversion_not_got_importing without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_unlock_v3_license_open_fail_user_not_match without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_unlock_v3_uav_license_too_old without required default value.
+warn: removing resource com.example.agrodroneplanner:string/nfz_unlock_view_map without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_10_0_0 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_10_0_6 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_10_0_7 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_10_1_0 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_1_0 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_1_1 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_1_2 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_1_3 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_1_4 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_1_5 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_1_6 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_1_6_1 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_1_7 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_1_7_2 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_1_8_0 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_1_9_0 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_1_9_2 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_2_4_1 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_3_0_1 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_4_0_1 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_4_1_1 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_5_0_1 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_5_0_2 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_5_1_1 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_5_2_1 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_6_0_1 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_6_0_1_6 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_6_1_1 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_6_1_2 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_7_0 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_7_1_0 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_8_0_0 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_9_0_5 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_9_1_0 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/release_note_9_2_0 without required default value.
+warn: removing resource com.example.agrodroneplanner:string/setting_ui_flyfrb_unlock_refresh_empty without required default value.
+warn: removing resource com.example.agrodroneplanner:string/setting_ui_flyfrb_unlock_refresh_fail without required default value.
+warn: removing resource com.example.agrodroneplanner:string/setting_ui_flyfrb_unlock_refresh_success without required default value.
+warn: removing resource com.example.agrodroneplanner:string/v2_nfz_unlock_geo_type without required default value.
+warn: removing resource com.example.agrodroneplanner:string/v2_nfz_unlock_white_list_type without required default value.
+
+
+[Incubating] Problems report is available at: file:///C:/Users/nainj/AndroidStudioProjects/AgroDronePlanner/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':android-sdk-v5-uxsdk:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to generate a Build Scan (Powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.1.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 2m 18s
+49 actionable tasks: 15 executed, 34 up-to-date

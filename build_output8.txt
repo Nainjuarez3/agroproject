@@ -1,0 +1,34 @@
+
+FAILURE: Build completed with 2 failures.
+
+1: Task failed with an exception.
+-----------
+* Where:
+Build file 'C:\Users\nainj\AndroidStudioProjects\AgroDronePlanner\android-sdk-v5-uxsdk\build.gradle' line: 2
+
+* What went wrong:
+A problem occurred evaluating project ':android-sdk-v5-uxsdk'.
+> Failed to apply plugin 'kotlin-android'.
+   > Cannot add extension with name 'kotlin', as there is an extension already registered with that name.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to generate a Build Scan (Powered by Develocity).
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+2: Task failed with an exception.
+-----------
+* What went wrong:
+A problem occurred configuring project ':android-sdk-v5-uxsdk'.
+> Android Gradle Plugin: project ':android-sdk-v5-uxsdk' does not specify `compileSdk` in build.gradle (C:\Users\nainj\AndroidStudioProjects\AgroDronePlanner\android-sdk-v5-uxsdk\build.gradle).
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to generate a Build Scan (Powered by Develocity).
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+BUILD FAILED in 3s
